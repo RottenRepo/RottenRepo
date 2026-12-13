@@ -1,0 +1,72 @@
+{
+  "username": "RottenRepo",
+  "columns": 2,
+  "max_cards": 6,
+  "sort": "pushed",
+  "auto_discover": true,
+  "exclude_forks": true,
+  "exclude_archived": true,
+  "exclude_repos": ["RottenRepo"],
+
+  "theme": {
+    "bg": "#0d1117",
+    "border": "#30363d",
+    "title": "#58a6ff",
+    "text": "#c9d1d9",
+    "muted": "#8b949e",
+    "accent1": "#1f6feb",
+    "accent2": "#7ee787"
+  },
+
+  "repos": {
+    "Hybrid-Web-Extraction-Architecture": {
+      "order": 2,
+      "emoji": "🕸️",
+      "title": "Site Update",
+      "description": "Android web-data extraction app with a FastAPI + PostgreSQL receiver. Architecture and example pipeline.",
+      "topics": ["fastapi", "postgresql", "etl"],
+      "files": ["README.md"]
+    },
+    "postgres-practice-android": {
+      "order": 3,
+      "emoji": "🐘",
+      "title": "Postgres Practice",
+      "description": "Run SQL on a real PostgreSQL database from your phone. A Markdown notebook saves every question, query and output.",
+      "topics": ["sql", "postgresql", "android"]
+    },
+    "monitor-events-pipeline": {
+      "order": 4,
+      "emoji": "📡",
+      "title": "Monitor Events Pipeline",
+      "description": "FastAPI + Postgres + SQL queries + Airflow DAG for processing monitoring events end to end.",
+      "topics": ["airflow", "fastapi", "etl"]
+    }
+  },
+
+  "extra_cards": [
+    {
+      "title": "ETL Orchestrator Lab",
+      "emoji": "🧪",
+      "order": 1,
+      "description": "Browser playground with an Airflow-style scheduler, file sensors, retries, data-lake zones (landing to quarantine), a SQL library and run reports.",
+      "topics": ["etl", "airflow", "sql"],
+      "meta": "Live demo · smdp.dev",
+      "url": "https://smdp.dev",
+      "buttons": [
+        {"label": "Live Demo", "url": "https://smdp.dev", "color": "2ea043", "logo": "googlechrome"}
+      ]
+    },
+    {
+      "title": "Bills",
+      "emoji": "📱",
+      "order": 5,
+      "description": "Offline client ledger app on Google Play. Track shops, daily purchases and payments with local backup. Built with AI assistance.",
+      "topics": ["android", "offline-first"],
+      "meta": "Google Play · Android",
+      "url": "https://play.google.com/store/apps/details?id=com.sam.bills",
+      "buttons": [
+        {"label": "Get on Google Play", "url": "https://play.google.com/store/apps/details?id=com.sam.bills", "color": "01875f", "logo": "googleplay"}
+      ]
+    }
+  ]
+}
